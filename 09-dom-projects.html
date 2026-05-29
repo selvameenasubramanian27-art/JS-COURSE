@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM Projects</title>
+</head>
+
+<body>
+  <p>Youtube Subscribe Button</p>
+  <button onclick="
+    subscribe();
+  " class="js-subscribe-button"> Subscribe
+  </button>
+
+  <p>Amazon SHipping Calculate</p>
+  <input type="text" placeholder="Cost of Order" class="js-cost-input" onkeydown="
+    handleCostKeydown(event);
+    ">
+  <button onclick="
+      calculateTotal();
+    ">Calculate</button>
+  <p class="js-total-cost"></p>
+
+
+  <button onclick="
+      document.querySelector('.js-choice')
+        .innerHTML = 'You chose: heads';
+    ">heads</button>
+
+  <button onclick="
+      document.querySelector('.js-choice')
+        .innerHTML = 'You chose: tails';
+    ">tails</button>
+
+    <p class="js-choice"></p>
+
+
+  <script>
+    String(25)
+    console.log('25' - 5);
+    console.log('25' + 5);
+
+    window.document
+    window.console.log('window');
+    window.alert
+
+    function handleCostKeydown(event) {
+      if (event.key === 'Enter') {
+        calculateTotal();
+      }
+    }
+
+    function calculateTotal() {
+      const inputElement = document.querySelector('.js-cost-input');
+      let cost = Number(inputElement.value);
+
+      if (cost < 40) {
+        cost = cost + 10;
+      }
+
+      document.querySelector('.js-total-cost')
+        .innerHTML = `$${cost}`;
+    }
+
+    function subscribe() {
+      const buttonElement = document.querySelector('.js-subscribe-button');
+
+      if (buttonElement.innerText === 'Subscribe') {
+        buttonElement.innerHTML = 'Subscribed'
+      } else {
+        buttonElement.innerHTML = 'Subscribe'
+      }
+    }
+
+    function choose() {
+      const headButton = document.querySelector('.js-head-btn');
+
+      if (headButton.innerText === 'heads') {
+        headButton.innerHTML
+      }
+    }
+  </script>
+</body>
+
+</html>
